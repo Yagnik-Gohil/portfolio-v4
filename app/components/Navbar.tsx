@@ -46,7 +46,6 @@ export default function Navbar() {
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
     { href: "/articles", label: "Articles" },
-    { href: "/library", label: "Bookshelf" },
     { href: "/contact", label: "Contact" },
   ];
 

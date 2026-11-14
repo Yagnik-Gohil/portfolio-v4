@@ -21,7 +21,7 @@ Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4 (via `@tailwindcs
 
 **Static export.** `next.config.ts` sets `output: 'export'` and `trailingSlash: true`. That means no server runtime: no API routes, no runtime `headers()`/`cookies()`, and every dynamic route must provide `generateStaticParams`. Remote images are allowed only from `*.cloudfront.net`, where all thumbnails and profile images are hosted.
 
-**Pages split into server and client parts.** Each route's `page.tsx` is a server component that exports `generateMetadata` (built with `makeMetadata` from `lib/seo.ts`, which sets the canonical URL on `https://yagnik.dev` plus OG/Twitter tags) and renders a sibling `"use client"` component (`About.tsx`, `Articles.tsx`, `Bookshelf.tsx`) for anything interactive or animated.
+**Pages split into server and client parts.** Each route's `page.tsx` is a server component that exports `generateMetadata` (built with `makeMetadata` from `lib/seo.ts`, which sets the canonical URL on `https://yagnik.dev` plus OG/Twitter tags) and renders a sibling `"use client"` component (`About.tsx`, `Articles.tsx`) for anything interactive or animated.
 
 **Article system.** It has three parts that must stay in sync:
 1. `app/data/seriesData.ts` holds the metadata. `allArticles` is the single source of truth (title, slug, description, tags, CloudFront `image`, display `date`, and `prev`/`next` slugs that link chapters). `allSeries` builds each series's `posts` by filtering `allArticles` on a hand-written list of slugs.
