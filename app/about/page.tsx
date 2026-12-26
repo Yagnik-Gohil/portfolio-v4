@@ -6,7 +6,7 @@ export async function generateMetadata() {
   return makeMetadata({
     title: "About | Yagnik Gohil",
     description:
-      "Explore Yagnik Gohil’s journey — career highlights, fun GitHub projects, and professional certifications.",
+      "Explore Yagnik Gohil’s journey: career highlights, fun GitHub projects, and professional certifications.",
     path: `/about`,
     image: USER_IMAGE,
   });

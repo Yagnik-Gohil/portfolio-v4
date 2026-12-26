@@ -87,18 +87,27 @@ export default function About() {
         <h1 className="text-4xl sm:text-5xl font-bold mb-4">About</h1>
 
         <p className="text-base sm:text-lg leading-relaxed">
-          I like building things end to end — from clean UIs to solid backend
+          I like building things end to end, from clean UIs to solid backend
           systems.
         </p>
         <p className="text-base sm:text-lg leading-relaxed">
-          Currently working at <span className="font-semibold">SolGuruz</span>{" "}
-          (since 2022), where I design and build backend systems for platforms
-          in real estate, e-commerce, inventory management, and social media —
-          including a sports tracking app.
+          Currently a Software Engineer at{" "}
+          <span className="font-semibold">AltaDX</span> (since 2026).
         </p>
         <p className="text-base sm:text-lg leading-relaxed">
-          Previously at <span className="font-semibold">TatvaSoft</span>,
-          building web apps and improving database performance.
+          Before that, I worked at{" "}
+          <span className="font-semibold">DXFactor</span> building with
+          Node.js and React, and spent three years at{" "}
+          <span className="font-semibold">SolGuruz</span> (2022–2025)
+          designing backend systems for platforms in real estate, e-commerce,
+          inventory management, and social media (including a sports
+          tracking app) using Express, Feathers, Nest.js, and PostgreSQL.
+        </p>
+        <p className="text-base sm:text-lg leading-relaxed">
+          I started out at <span className="font-semibold">TatvaSoft</span>,
+          first as an intern and then as a Software Engineer, building web apps
+          with ASP.NET Core and optimizing SQL stored procedures for better
+          database performance.
         </p>
       </motion.section>
 
@@ -143,7 +152,7 @@ export default function About() {
                     </p>
                   </div>
                   <p className="text-sm opacity-70 mt-2">
-                    {cert.issuer} — {cert.year}
+                    {cert.issuer} · {cert.year}
                   </p>
                 </motion.a>
               ))}
